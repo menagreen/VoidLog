@@ -1,0 +1,1545 @@
+[
+  {
+    "key": "mothwing_cloak",
+    "name": "Mothwing Cloak",
+    "category": "Habilidades",
+    "area": "Greenpath",
+    "description": "Permite realizar un dash horizontal.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota a Hornet (Greenpath) y recoge el manto."
+      ],
+      "tips": [
+        "Útil para esquivar y acceder a nuevas áreas."
+      ],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mantis_claw",
+    "name": "Mantis Claw",
+    "category": "Habilidades",
+    "area": "Mantis Village",
+    "description": "Permite agarrarse a paredes y saltar de ellas.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Explora Mantis Village",
+        "Activa mecanismos y reclama la garra."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "monarch_wings",
+    "name": "Monarch Wings",
+    "category": "Habilidades",
+    "area": "Ancient Basin",
+    "description": "Permite doble salto.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota enemigos en zonas profundas y encuentra el cofre con las alas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "crystal_heart",
+    "name": "Crystal Heart",
+    "category": "Habilidades",
+    "area": "Crystal Peak",
+    "description": "Permite carga de super dash horizontal.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Resuelve plataformas y activa la habilidad en Crystal Peak."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "shade_cloak",
+    "name": "Shade Cloak",
+    "category": "Habilidades",
+    "area": "Abyss",
+    "description": "Dash que atraviesa sombras y evita daño de ciertos proyectiles.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Accede al Abyss y completa la sección para reclamar el manto."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "ismas_tear",
+    "name": "Isma's Tear",
+    "category": "Habilidades",
+    "area": "Royal Waterways",
+    "description": "Permite nadar en zonas ácidas.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Explora Royal Waterways y encuentra Isma's Tear en un cofre oculto."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "dream_nail",
+    "name": "Dream Nail",
+    "category": "Habilidades",
+    "area": "Resting Grounds",
+    "description": "Permite interactuar con los sueños y recolectar esencia.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Habla con el Seer en Resting Grounds para obtener el Dream Nail."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "awoken_dream_nail",
+    "name": "Awoken Dream Nail",
+    "category": "Habilidades",
+    "area": "Resting Grounds",
+    "description": "Versión mejorada del Dream Nail que permite acceder a lineas de diálogo y secretos.",
+    "guide": {
+      "requirements": [
+        "900 Essence"
+      ],
+      "steps": [
+        "Reúne 900 Essence y habla con el Seer."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "vengeful_spirit",
+    "name": "Vengeful Spirit",
+    "category": "Hechizos",
+    "area": "Forgotten Crossroads",
+    "description": "Hechizo proyectil hacia adelante.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue el hechizo vendiendo certain items y activando la habilidad con el Seer?"
+      ],
+      "tips": [
+        "Útil para daño a distancia."
+      ],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "shade_soul",
+    "name": "Shade Soul",
+    "category": "Hechizos",
+    "area": "Mejora",
+    "description": "Versión mejorada de Vengeful Spirit con mayor daño.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Mejora el Vengeful Spirit con una mejora encontrada en el juego."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "desolate_dive",
+    "name": "Desolate Dive",
+    "category": "Hechizos",
+    "area": "City of Tears",
+    "description": "Ataque descendente con impacto fuerte.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al Soul Master para desbloquear el movimiento y aprenderlo."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "howling_wraiths",
+    "name": "Howling Wraiths",
+    "category": "Hechizos",
+    "area": "Fog Canyon",
+    "description": "Hechizo que lanza proyectiles hacia arriba.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra el grimorio que enseña el grito en Fog Canyon."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "cyclone_slash",
+    "name": "Cyclone Slash",
+    "category": "Técnicas del Nail",
+    "area": "Nailmaster Mato",
+    "description": "Ataque giratorio cargado.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Visita a Nailmaster Mato y completa su desafío."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "great_slash",
+    "name": "Great Slash",
+    "category": "Técnicas del Nail",
+    "area": "Nailmaster Sheo",
+    "description": "Corte poderoso cargado.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Visita a Nailmaster Sheo y completa su desafío."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "dash_slash",
+    "name": "Dash Slash",
+    "category": "Técnicas del Nail",
+    "area": "Nailmaster Oro",
+    "description": "Corte realizado durante el dash.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Visita a Nailmaster Oro y completa su desafío."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grubsong",
+    "name": "Grubsong",
+    "category": "Amuletos",
+    "area": "Grubfather",
+    "description": "Ganas soul al recibir daño.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "wayward_compass",
+    "name": "Wayward Compass",
+    "category": "Amuletos",
+    "area": "Dirtmouth",
+    "description": "Muestra tu posición en el mapa.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "longnail",
+    "name": "Longnail",
+    "category": "Amuletos",
+    "area": "Mantis Village",
+    "description": "Aumenta el alcance del Nail.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "shaman_stone",
+    "name": "Shaman Stone",
+    "category": "Amuletos",
+    "area": "Forgotten Crossroads",
+    "description": "Aumenta daño de hechizos.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mark_of_pride",
+    "name": "Mark of Pride",
+    "category": "Amuletos",
+    "area": "Mantis Village",
+    "description": "Aumenta notablemente el alcance del Nail.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "quick_slash",
+    "name": "Quick Slash",
+    "category": "Amuletos",
+    "area": "Kingdom's Edge",
+    "description": "Aumenta la velocidad de ataque.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "soul_catcher",
+    "name": "Soul Catcher",
+    "category": "Amuletos",
+    "area": "Ancestral Mound",
+    "description": "Aumenta el soul ganado por golpe.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "soul_eater",
+    "name": "Soul Eater",
+    "category": "Amuletos",
+    "area": "Ancestral Mound",
+    "description": "Aumenta el soul por daño y curación.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "spell_twister",
+    "name": "Spell Twister",
+    "category": "Amuletos",
+    "area": "City of Tears",
+    "description": "Reduce el coste de soul de los hechizos.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "dashmaster",
+    "name": "Dashmaster",
+    "category": "Amuletos",
+    "area": "Hidden",
+    "description": "Permite cadenas de dash más largas; mejora técnica de dash.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "sprintmaster",
+    "name": "Sprintmaster",
+    "category": "Amuletos",
+    "area": "Kingdom's Edge",
+    "description": "Aumenta la velocidad de movimiento.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "fragile_heart",
+    "name": "Fragile Heart",
+    "category": "Amuletos",
+    "area": "Fungal Wastes",
+    "description": "Aumenta la salud (frágil).",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "fragile_greed",
+    "name": "Fragile Greed",
+    "category": "Amuletos",
+    "area": "Fungal Wastes",
+    "description": "Aumenta la geo recolectada (frágil).",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "fragile_strength",
+    "name": "Fragile Strength",
+    "category": "Amuletos",
+    "area": "Fungal Wastes",
+    "description": "Aumenta el daño (frágil).",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "unbreakable_heart",
+    "name": "Unbreakable Heart",
+    "category": "Amuletos",
+    "area": "Fungal Wastes",
+    "description": "Versión no frágil de Fragile Heart.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "unbreakable_greed",
+    "name": "Unbreakable Greed",
+    "category": "Amuletos",
+    "area": "Fungal Wastes",
+    "description": "Versión no frágil de Fragile Greed.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "unbreakable_strength",
+    "name": "Unbreakable Strength",
+    "category": "Amuletos",
+    "area": "Fungal Wastes",
+    "description": "Versión no frágil de Fragile Strength.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "notch_placeholder_1",
+    "name": "Charm Placeholder 1",
+    "category": "Amuletos",
+    "area": "Amuletos",
+    "description": "Placeholder para charms menos comunes.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "notch_placeholder_2",
+    "name": "Charm Placeholder 2",
+    "category": "Amuletos",
+    "area": "Amuletos",
+    "description": "Placeholder para charms menos comunes.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Consigue en la ubicación indicada."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mask_shard_1",
+    "name": "Mask Shard #1",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de máscara. Colecciona 4 para aumentar la vida.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Busca cofres y derrotas en zonas específicas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mask_shard_2",
+    "name": "Mask Shard #2",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de máscara. Colecciona 4 para aumentar la vida.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Busca cofres y derrotas en zonas específicas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mask_shard_3",
+    "name": "Mask Shard #3",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de máscara. Colecciona 4 para aumentar la vida.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Busca cofres y derrotas en zonas específicas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mask_shard_4",
+    "name": "Mask Shard #4",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de máscara. Colecciona 4 para aumentar la vida.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Busca cofres y derrotas en zonas específicas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mask_shard_5",
+    "name": "Mask Shard #5",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de máscara. Colecciona 4 para aumentar la vida.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Busca cofres y derrotas en zonas específicas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mask_shard_6",
+    "name": "Mask Shard #6",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de máscara. Colecciona 4 para aumentar la vida.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Busca cofres y derrotas en zonas específicas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mask_shard_7",
+    "name": "Mask Shard #7",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de máscara. Colecciona 4 para aumentar la vida.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Busca cofres y derrotas en zonas específicas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mask_shard_8",
+    "name": "Mask Shard #8",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de máscara. Colecciona 4 para aumentar la vida.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Busca cofres y derrotas en zonas específicas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "vessel_fragment_1",
+    "name": "Vessel Fragment #1",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de recipiente. Colecciona 4 para aumentar el recipiente de alma.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Explora cuevas y cofres."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "vessel_fragment_2",
+    "name": "Vessel Fragment #2",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de recipiente. Colecciona 4 para aumentar el recipiente de alma.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Explora cuevas y cofres."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "vessel_fragment_3",
+    "name": "Vessel Fragment #3",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de recipiente. Colecciona 4 para aumentar el recipiente de alma.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Explora cuevas y cofres."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "vessel_fragment_4",
+    "name": "Vessel Fragment #4",
+    "category": "Fragmentos",
+    "area": "Varía por mapa",
+    "description": "Fragmento de recipiente. Colecciona 4 para aumentar el recipiente de alma.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Explora cuevas y cofres."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "monomon_the_teacher",
+    "name": "Monomon the Teacher (Dreamer)",
+    "category": "Dreamers",
+    "area": "Deepnest/Sealed Chambers",
+    "description": "Derrota a Monomon para romper una barrera esencial del juego.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Localiza y derrota a Monomon."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "lurien_the_watcher",
+    "name": "Lurien the Watcher (Dreamer)",
+    "category": "Dreamers",
+    "area": "Crystal Peak",
+    "description": "Derrota a Lurien para avanzar en la historia.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Localiza y derrota a Lurien."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "herrah_the_beast",
+    "name": "Herrah the Beast (Dreamer)",
+    "category": "Dreamers",
+    "area": "Deepnest",
+    "description": "Derrota a Herrah para continuar la trama principal.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Localiza y derrota a Herrah."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "simple_key",
+    "name": "Simple Key",
+    "category": "Llaves",
+    "area": "Various",
+    "description": "Llave simple usada para abrir cofres o puertas pequeñas.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Compra o encuentra en el mundo."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "elegant_key",
+    "name": "Elegant Key",
+    "category": "Llaves",
+    "area": "Deepnest",
+    "description": "Llave elegante con usos especiales en la ciudad.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Obténla en una zona oculta."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "shopkeepers_key",
+    "name": "Shopkeeper's Key",
+    "category": "Llaves",
+    "area": "Crystal Peak",
+    "description": "Llave que permite acceder a zonas de comercio bloqueadas.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Recoge tras ciertos eventos."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "jonnis_blessing",
+    "name": "Joni's Blessing",
+    "category": "Especial",
+    "area": "Godhome/Grimm?",
+    "description": "Objeto raro con efecto permanente (ejemplo).",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Completa la quest o desafío correspondiente."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": "DLC/Optional"
+  },
+  {
+    "key": "hornet_greenpath",
+    "name": "Hornet (Greenpath)",
+    "category": "Jefes",
+    "area": "Greenpath",
+    "description": "Jefe importante del juego. Rastreable para lograr logros.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al jefe."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "hornet_kingdoms_edge",
+    "name": "Hornet (Kingdom's Edge)",
+    "category": "Jefes",
+    "area": "Kingdom's Edge",
+    "description": "Jefe importante del juego. Rastreable para lograr logros.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al jefe."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "mantis_lords",
+    "name": "Mantis Lords",
+    "category": "Jefes",
+    "area": "Mantis Village",
+    "description": "Jefe importante del juego. Rastreable para lograr logros.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al jefe."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "broken_vessel",
+    "name": "Broken Vessel",
+    "category": "Jefes",
+    "area": "Ruins",
+    "description": "Jefe importante del juego. Rastreable para lograr logros.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al jefe."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "dung_defender",
+    "name": "Dung Defender",
+    "category": "Jefes",
+    "area": "Fungal Wastes",
+    "description": "Jefe importante del juego. Rastreable para lograr logros.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al jefe."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "nosk",
+    "name": "Nosk",
+    "category": "Jefes opcionales",
+    "area": "Deepnest",
+    "description": "Jefe importante del juego. Rastreable para lograr logros.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al jefe."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "soul_master",
+    "name": "Soul Master",
+    "category": "Jefes",
+    "area": "Ancient Basin",
+    "description": "Jefe importante del juego. Rastreable para lograr logros.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al jefe."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "the_trial_of_fools",
+    "name": "Trial of Fools (boss challenge)",
+    "category": "Jefes opcionales",
+    "area": "Colosseum",
+    "description": "Jefe importante del juego. Rastreable para lograr logros.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Derrota al jefe."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_1",
+    "name": "Grub #1",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_2",
+    "name": "Grub #2",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_3",
+    "name": "Grub #3",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_4",
+    "name": "Grub #4",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_5",
+    "name": "Grub #5",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_6",
+    "name": "Grub #6",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_7",
+    "name": "Grub #7",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_8",
+    "name": "Grub #8",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_9",
+    "name": "Grub #9",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grub_10",
+    "name": "Grub #10",
+    "category": "Grubs",
+    "area": "Various",
+    "description": "Rescata a la oruga y devuélvela al Grubfather.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Encuentra y rescata la oruga en su ubicación."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "grubfather",
+    "name": "Grubfather (rescate)",
+    "category": "Grubs",
+    "area": "Forgotten Crossroads",
+    "description": "Devuelve orugas aquí para obtener recompensas.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Habla con el Grubfather tras rescatar orugas."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "stag_call",
+    "name": "Stag Station - Call",
+    "category": "Transporte",
+    "area": "Stag Stations",
+    "description": "Permite viajar entre estaciones de stag.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Usa la estación para viajar."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "stag_token",
+    "name": "Stag Token (ejemplo)",
+    "category": "Transporte",
+    "area": "Stag Stations",
+    "description": "Objeto relacionado con estaciones (placeholder).",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Usa la estación para viajar."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "map_fragment_sample",
+    "name": "Map (ejemplo)",
+    "category": "Mapas",
+    "area": "Tienda Iselda",
+    "description": "Mapa del área que se puede completar con quills.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Compra el mapa a Iselda y recolecta quills para rellenarlo."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "geo_sample",
+    "name": "Geo (ejemplo)",
+    "category": "Recurso",
+    "area": "Various",
+    "description": "Moneda del juego.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Recógela de enemigos y cofres."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_1",
+    "name": "Item placeholder #1",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_2",
+    "name": "Item placeholder #2",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_3",
+    "name": "Item placeholder #3",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_4",
+    "name": "Item placeholder #4",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_5",
+    "name": "Item placeholder #5",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_6",
+    "name": "Item placeholder #6",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_7",
+    "name": "Item placeholder #7",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_8",
+    "name": "Item placeholder #8",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_9",
+    "name": "Item placeholder #9",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_10",
+    "name": "Item placeholder #10",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_11",
+    "name": "Item placeholder #11",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_12",
+    "name": "Item placeholder #12",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_13",
+    "name": "Item placeholder #13",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_14",
+    "name": "Item placeholder #14",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_15",
+    "name": "Item placeholder #15",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_16",
+    "name": "Item placeholder #16",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_17",
+    "name": "Item placeholder #17",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_18",
+    "name": "Item placeholder #18",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_19",
+    "name": "Item placeholder #19",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  },
+  {
+    "key": "placeholder_item_20",
+    "name": "Item placeholder #20",
+    "category": "Placeholder",
+    "area": "Varía",
+    "description": "Elemento placeholder para completar el set completo más tarde.",
+    "guide": {
+      "requirements": [],
+      "steps": [
+        "Reemplaza este placeholder con datos reales."
+      ],
+      "tips": [],
+      "external": []
+    },
+    "dlc": ""
+  }
+]
